@@ -20,7 +20,7 @@ Laboratório corporativo virtualizado desenvolvido no **VMware Workstation** com
 | `VEEAM-SRV` | Windows Server 2022 (Veeam B&R CE) | `10.10.20.50` | 5 GB RAM / `E:\` ReFS 64 KB |
 
 ## Documentação (Em construção)
-- [ ] `docs/01-ambiente-e-topologia.md` — Redes virtuais, switches e dimensionamento
+- [✅] `docs/01-ambiente-e-topologia.md` — Redes virtuais, switches e dimensionamento
 - [ ] `docs/02-firewall-pfsense.md` — Interfaces, aliases, regras stateful e logs
 - [ ] `docs/03-ad-dns-dhcp.md` — Domínio, registros A/PTR/SRV e escopos DHCP
 - [ ] `docs/04-zabbix-monitoring.md` — Zabbix Server, MariaDB, agents e alertas
