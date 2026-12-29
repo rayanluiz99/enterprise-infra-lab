@@ -25,7 +25,7 @@ Laboratório corporativo virtualizado desenvolvido no **VMware Workstation** com
 - [ ] `docs/03-ad-dns-dhcp.md` — Domínio, registros A/PTR/SRV e escopos DHCP
 - [ ] `docs/04-zabbix-monitoring.md` — Zabbix Server, MariaDB, agents e alertas
 - [ ] `docs/05-oracle-linux.md` — Provisionamento base e SSH
-- [ ] `docs/06-veeam-backup.md` — Repositório ReFS 64 KB, Protection Groups, GFS e troubleshooting
-- [ ] `docs/07-dump-banco-e-restore.md` — `mariadb-dump` consistente e testes de restauração
+- [✅] `docs/06-veeam-backup.md` — Repositório ReFS 64 KB, Protection Groups, GFS e troubleshooting
+- [✅] `docs/07-dump-banco-e-restore.md` — `mariadb-dump` consistente e testes de restauração
 - [ ] `docs/08-web-proxy-vip.md` — Nginx, Proxy Reverso HTTPS, VIP e DNAT
 - [ ] `docs/09-vpn-acesso-remoto.md` — VPN e regras restritas
